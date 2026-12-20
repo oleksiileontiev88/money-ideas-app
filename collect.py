@@ -50,6 +50,7 @@ NOISE = re.compile(r"^(ask|show|launch|tell) hn|\bfree\b.*\b(calculator|tool|gen
 MONEY = re.compile(r"\$\s?(\d[\d,\.]*)\s?(k|K|m|M)?")
 PROOF = re.compile(r"\b(revenue|mrr|profit|earned|made|income|paid|sales|clients?)\b", re.I)
 CHEAP = re.compile(r"\b(\$0|free|no money|no budget|zero cost|no investment|from scratch|laptop|phone|no experience)\b", re.I)
+BAIT = re.compile(r"(could|can|will|might) make you|\b\d+ (passive income |side hustle |business )?ideas\b|a day\b|per day\b|overnight|ignore", re.I)
 COSTLY = re.compile(r"\b(inventory|franchise|loan|rent a|buy a|invested \$\d{4,}|warehouse|equipment|truck)\b", re.I)
 
 
@@ -212,7 +213,11 @@ def score(item):
     elif item["points"] >= 100:
         why.append("много голосов (%d)" % item["points"])
     amount = money_amount(t)
-    proof = bool(PROOF.search(t)) and amount > 0
+    bait = bool(BAIT.search(t))
+    proof = bool(PROOF.search(t)) and amount > 0 and not bait
+    if bait:
+        pts -= 15
+        why.append("похоже на кликбейт")
     if proof:
         pts += 25
         why.append("названа сумма ($%s)" % ("{:,.0f}".format(amount)))
