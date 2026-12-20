@@ -1,0 +1,39 @@
+name: Daily ideas
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect ideas
+        run: python3 collect.py
+      - name: Commit data
+        run: |
+          git config user.name "ideas-bot"
+          git config user.email "ideas-bot@users.noreply.github.com"
+          git add data/ideas.json
+          git diff --cached --quiet || (git commit -m "update ideas" && git pull --rebase origin main && git push origin HEAD:main)
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - uses: actions/deploy-pages@v4

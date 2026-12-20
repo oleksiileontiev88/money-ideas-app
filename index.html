@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1720">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Идеи заработка</title>
+<style>
+:root{--bg:#0f1720;--card:#18222d;--line:#26333f;--tx:#e8eef4;--mut:#8da0b3;--ok:#3ddc97;--warn:#f5b942;--bad:#ff6b6b;--ac:#4cc2ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-bottom:70px}
+header{padding:16px 16px 8px;max-width:760px;margin:auto}
+h1{font-size:22px;margin:0}
+.sub{color:var(--mut);font-size:13px;margin-top:2px}
+main{max-width:760px;margin:auto;padding:0 12px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#0b1118;border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;border:0;color:var(--mut);padding:12px 4px;font-size:14px}
+nav button.on{color:var(--ac);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
+.card.real{border-color:var(--ok)}
+.t{font-weight:600;margin:0 0 6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--mut);margin-bottom:6px}
+.tag{background:#0f1720;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.sc{font-weight:700;color:var(--ok)} .sc.mid{color:var(--warn)} .sc.low{color:var(--bad)}
+.why{font-size:14px;color:#c4d1dd;margin:4px 0 8px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.btn{background:#22313f;border:1px solid var(--line);color:var(--tx);border-radius:10px;padding:7px 11px;font-size:14px;text-decoration:none}
+.btn.pri{background:var(--ac);color:#04202e;border-color:var(--ac);font-weight:600}
+h2{font-size:16px;margin:16px 4px 4px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 2px}
+.chip{white-space:nowrap;background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:999px;padding:6px 12px;font-size:14px}
+.chip.on{background:var(--ac);color:#04202e;border-color:var(--ac)}
+.note{color:var(--mut);font-size:13px;margin:10px 4px}
+.sum{display:flex;gap:10px}.sum div{flex:1;text-align:center}.sum b{display:block;font-size:22px}
+input{background:#0f1720;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:7px;width:110px;font-size:15px}
+.empty{color:var(--mut);text-align:center;padding:30px 10px}
+</style>
+</head>
+<body>
+<header>
+  <h1>💡 Идеи заработка</h1>
+  <div class="sub" id="upd">загрузка…</div>
+</header>
+<main id="main"></main>
+<nav>
+  <button data-v="today" class="on">Сегодня</button>
+  <button data-v="cats">Категории</button>
+  <button data-v="mine">Мои пробы</button>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>
