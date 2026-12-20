@@ -41,9 +41,11 @@ AD = re.compile(
     r"limited spots|secret method|guaranteed|100% passive|financial freedom in|"
     r"free ebook|coupon|promo code|giveaway|affiliate link|sign up now)\b", re.I)
 IDEA = re.compile(
-    r"(side ?hustle|passive income|made \$|earn|revenue|mrr|profit|bootstrapp|"
-    r"indie|started|launched|sold|per month|/mo\b|a month|monthly|freelanc|"
-    r"business idea|\$\d)", re.I)
+    r"(side ?hustle|passive income|made \$|\$\s?\d[\d,\.]*\s?k?\s?(/|per|a)\s?(mo|month|year|yr|week)|"
+    r"revenue|mrr|profit|bootstrapp|per month|a month|monthly income|earn(ed|ing|s)\b|"
+    r"business idea|first (client|customer|sale)|quit my job)", re.I)
+# Запуски продуктов и вопросы — не опыт заработка
+NOISE = re.compile(r"^(ask|show|launch|tell) hn|\bfree\b.*\b(calculator|tool|generator)\b|\(20[01]\d\)", re.I)
 MONEY = re.compile(r"\$\s?(\d[\d,\.]*)\s?(k|K|m|M)?")
 PROOF = re.compile(r"\b(revenue|mrr|profit|earned|made|income|paid|sales|clients?)\b", re.I)
 CHEAP = re.compile(r"\b(\$0|free|no money|no budget|zero cost|no investment|from scratch|laptop|phone|no experience)\b", re.I)
@@ -152,7 +154,7 @@ def money_amount(title):
 def score(item):
     """Возвращает (балл 0..100, причины, флаги). Всё по открытым сигналам."""
     t = item["title"]
-    if AD.search(t) or not IDEA.search(t) or len(t) < 15:
+    if AD.search(t) or NOISE.search(t) or not IDEA.search(t) or len(t) < 15:
         return None
     pts, why = 0.0, []
     demand = math.log10(1 + item["points"] + 2 * item["comments"])  # 0..~4
