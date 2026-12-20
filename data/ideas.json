@@ -1,11 +1,356 @@
 {
  "updated": "2026-12-20",
- "ts": 1797729375,
+ "ts": 1797729446,
  "missing": [
-  "Reddit",
-  "dev.to"
+  "Reddit"
  ],
- "today": [],
+ "today": [
+  {
+   "id": "ask-hn-is-learning-a-waste-of-time",
+   "title": "Ask HN: Is learning a waste of time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "discuss": "https://news.ycombinator.com/item?id=50797973",
+   "source": "Hacker News",
+   "points": 1045,
+   "comments": 925,
+   "score": 50,
+   "why": [
+    "активно обсуждают (925 комментариев)"
+   ],
+   "proof": false,
+   "cheap": false,
+   "cat": "other",
+   "cat_name": "Другое",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "stop-renting-your-tools-freelancekit-free-invoices-rates-tax",
+   "title": "Stop renting your tools – FreelanceKit: free invoices/rates/taxes, $9 one-time",
+   "url": "https://getpaid.surge.sh/",
+   "discuss": "https://news.ycombinator.com/item?id=50962621",
+   "source": "Hacker News",
+   "points": 1,
+   "comments": 0,
+   "score": 41,
+   "why": [
+    "можно начать почти без денег"
+   ],
+   "proof": false,
+   "cheap": true,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "nine-months-and-5k-on-claude-it-kept-saying-done-when-nothin",
+   "title": "Nine months and $5k on Claude: it kept saying 'done' when nothing worked",
+   "url": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94",
+   "discuss": "https://news.ycombinator.com/item?id=50912581",
+   "source": "Hacker News",
+   "points": 22,
+   "comments": 20,
+   "score": 39,
+   "why": [
+    "активно обсуждают (20 комментариев)"
+   ],
+   "proof": false,
+   "cheap": false,
+   "cat": "ai",
+   "cat_name": "ИИ-услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "show-hn-proficalc-416-free-calculators-for-freelancers-no-si",
+   "title": "Show HN: ProfiCalc – 416 free calculators for freelancers, no sign-up",
+   "url": "https://proficalc.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50808985",
+   "source": "Hacker News",
+   "points": 1,
+   "comments": 0,
+   "score": 33,
+   "why": [
+    "можно начать почти без денег"
+   ],
+   "proof": false,
+   "cheap": true,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "a-free-korean-freelance-tax-estimator-vat-3-3-withholding-an",
+   "title": "A free Korean freelance tax estimator: VAT, 3.3% withholding, and what to move to a tax account each month",
+   "url": "https://dev.to/dampoostudio/a-free-korean-freelance-tax-estimator-vat-33-withholding-and-what-to-move-to-a-tax-account-i3c",
+   "discuss": "https://dev.to/dampoostudio/a-free-korean-freelance-tax-estimator-vat-33-withholding-and-what-to-move-to-a-tax-account-i3c",
+   "source": "dev.to",
+   "points": 0,
+   "comments": 0,
+   "score": 24,
+   "why": [
+    "можно начать почти без денег"
+   ],
+   "proof": false,
+   "cheap": true,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "freelancing-on-wave-s-free-plan-without-bank-feeds-a-10-minu",
+   "title": "Freelancing on Wave's free plan without bank feeds: a 10-minute monthly statement routine",
+   "url": "https://dev.to/statementfix/freelancing-on-waves-free-plan-without-bank-feeds-a-10-minute-monthly-statement-routine-3n5b",
+   "discuss": "https://dev.to/statementfix/freelancing-on-waves-free-plan-without-bank-feeds-a-10-minute-monthly-statement-routine-3n5b",
+   "source": "dev.to",
+   "points": 0,
+   "comments": 0,
+   "score": 24,
+   "why": [
+    "можно начать почти без денег"
+   ],
+   "proof": false,
+   "cheap": true,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "your-25-fiverr-tip-is-a-20-tip",
+   "title": "Your $25 Fiverr Tip Is a $20 Tip",
+   "url": "https://dev.to/pauljackson77/your-25-fiverr-tip-is-a-20-tip-27jh",
+   "discuss": "https://dev.to/pauljackson77/your-25-fiverr-tip-is-a-20-tip-27jh",
+   "source": "dev.to",
+   "points": 1,
+   "comments": 3,
+   "score": 22,
+   "why": [],
+   "proof": false,
+   "cheap": false,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "how-to-be-a-consultant-a-freelancer-or-an-independent-contra",
+   "title": "How to Be a Consultant, a Freelancer, or an Independent Contractor (2011)",
+   "url": "https://jacquesmattheij.com/be-consultant/",
+   "discuss": "https://news.ycombinator.com/item?id=50866608",
+   "source": "Hacker News",
+   "points": 6,
+   "comments": 1,
+   "score": 21,
+   "why": [],
+   "proof": false,
+   "cheap": false,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "freelancekit-no-subscription-9-once-invoices-rates-taxes-in-",
+   "title": "FreelanceKit: No subscription, $9 once – invoices, rates, taxes in one file",
+   "url": "https://getpaid.surge.sh/",
+   "discuss": "https://news.ycombinator.com/item?id=50969178",
+   "source": "Hacker News",
+   "points": 1,
+   "comments": 0,
+   "score": 21,
+   "why": [],
+   "proof": false,
+   "cheap": false,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "what-actually-lands-in-your-account-when-you-sell-a-100-digi",
+   "title": "What Actually Lands in Your Account When You Sell a $100 Digital Product (10 Creator Platforms, December 2026)",
+   "url": "https://dev.to/jkjung/what-actually-lands-in-your-account-when-you-sell-a-100-digital-product-10-creator-platforms-20la",
+   "discuss": "https://dev.to/jkjung/what-actually-lands-in-your-account-when-you-sell-a-100-digital-product-10-creator-platforms-20la",
+   "source": "dev.to",
+   "points": 1,
+   "comments": 1,
+   "score": 19,
+   "why": [],
+   "proof": false,
+   "cheap": false,
+   "cat": "content",
+   "cat_name": "Контент и блог",
+   "date": "2026-12-20"
+  }
+ ],
  "real": [],
- "archive": []
+ "archive": [
+  {
+   "id": "ask-hn-is-learning-a-waste-of-time",
+   "title": "Ask HN: Is learning a waste of time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "discuss": "https://news.ycombinator.com/item?id=50797973",
+   "source": "Hacker News",
+   "points": 1045,
+   "comments": 925,
+   "score": 50,
+   "why": [
+    "активно обсуждают (925 комментариев)"
+   ],
+   "proof": false,
+   "cheap": false,
+   "cat": "other",
+   "cat_name": "Другое",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "stop-renting-your-tools-freelancekit-free-invoices-rates-tax",
+   "title": "Stop renting your tools – FreelanceKit: free invoices/rates/taxes, $9 one-time",
+   "url": "https://getpaid.surge.sh/",
+   "discuss": "https://news.ycombinator.com/item?id=50962621",
+   "source": "Hacker News",
+   "points": 1,
+   "comments": 0,
+   "score": 41,
+   "why": [
+    "можно начать почти без денег"
+   ],
+   "proof": false,
+   "cheap": true,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "nine-months-and-5k-on-claude-it-kept-saying-done-when-nothin",
+   "title": "Nine months and $5k on Claude: it kept saying 'done' when nothing worked",
+   "url": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94",
+   "discuss": "https://news.ycombinator.com/item?id=50912581",
+   "source": "Hacker News",
+   "points": 22,
+   "comments": 20,
+   "score": 39,
+   "why": [
+    "активно обсуждают (20 комментариев)"
+   ],
+   "proof": false,
+   "cheap": false,
+   "cat": "ai",
+   "cat_name": "ИИ-услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "show-hn-proficalc-416-free-calculators-for-freelancers-no-si",
+   "title": "Show HN: ProfiCalc – 416 free calculators for freelancers, no sign-up",
+   "url": "https://proficalc.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50808985",
+   "source": "Hacker News",
+   "points": 1,
+   "comments": 0,
+   "score": 33,
+   "why": [
+    "можно начать почти без денег"
+   ],
+   "proof": false,
+   "cheap": true,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "a-free-korean-freelance-tax-estimator-vat-3-3-withholding-an",
+   "title": "A free Korean freelance tax estimator: VAT, 3.3% withholding, and what to move to a tax account each month",
+   "url": "https://dev.to/dampoostudio/a-free-korean-freelance-tax-estimator-vat-33-withholding-and-what-to-move-to-a-tax-account-i3c",
+   "discuss": "https://dev.to/dampoostudio/a-free-korean-freelance-tax-estimator-vat-33-withholding-and-what-to-move-to-a-tax-account-i3c",
+   "source": "dev.to",
+   "points": 0,
+   "comments": 0,
+   "score": 24,
+   "why": [
+    "можно начать почти без денег"
+   ],
+   "proof": false,
+   "cheap": true,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "freelancing-on-wave-s-free-plan-without-bank-feeds-a-10-minu",
+   "title": "Freelancing on Wave's free plan without bank feeds: a 10-minute monthly statement routine",
+   "url": "https://dev.to/statementfix/freelancing-on-waves-free-plan-without-bank-feeds-a-10-minute-monthly-statement-routine-3n5b",
+   "discuss": "https://dev.to/statementfix/freelancing-on-waves-free-plan-without-bank-feeds-a-10-minute-monthly-statement-routine-3n5b",
+   "source": "dev.to",
+   "points": 0,
+   "comments": 0,
+   "score": 24,
+   "why": [
+    "можно начать почти без денег"
+   ],
+   "proof": false,
+   "cheap": true,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "your-25-fiverr-tip-is-a-20-tip",
+   "title": "Your $25 Fiverr Tip Is a $20 Tip",
+   "url": "https://dev.to/pauljackson77/your-25-fiverr-tip-is-a-20-tip-27jh",
+   "discuss": "https://dev.to/pauljackson77/your-25-fiverr-tip-is-a-20-tip-27jh",
+   "source": "dev.to",
+   "points": 1,
+   "comments": 3,
+   "score": 22,
+   "why": [],
+   "proof": false,
+   "cheap": false,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "how-to-be-a-consultant-a-freelancer-or-an-independent-contra",
+   "title": "How to Be a Consultant, a Freelancer, or an Independent Contractor (2011)",
+   "url": "https://jacquesmattheij.com/be-consultant/",
+   "discuss": "https://news.ycombinator.com/item?id=50866608",
+   "source": "Hacker News",
+   "points": 6,
+   "comments": 1,
+   "score": 21,
+   "why": [],
+   "proof": false,
+   "cheap": false,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "freelancekit-no-subscription-9-once-invoices-rates-taxes-in-",
+   "title": "FreelanceKit: No subscription, $9 once – invoices, rates, taxes in one file",
+   "url": "https://getpaid.surge.sh/",
+   "discuss": "https://news.ycombinator.com/item?id=50969178",
+   "source": "Hacker News",
+   "points": 1,
+   "comments": 0,
+   "score": 21,
+   "why": [],
+   "proof": false,
+   "cheap": false,
+   "cat": "freelance",
+   "cat_name": "Фриланс и услуги",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "what-actually-lands-in-your-account-when-you-sell-a-100-digi",
+   "title": "What Actually Lands in Your Account When You Sell a $100 Digital Product (10 Creator Platforms, December 2026)",
+   "url": "https://dev.to/jkjung/what-actually-lands-in-your-account-when-you-sell-a-100-digital-product-10-creator-platforms-20la",
+   "discuss": "https://dev.to/jkjung/what-actually-lands-in-your-account-when-you-sell-a-100-digital-product-10-creator-platforms-20la",
+   "source": "dev.to",
+   "points": 1,
+   "comments": 1,
+   "score": 19,
+   "why": [],
+   "proof": false,
+   "cheap": false,
+   "cat": "content",
+   "cat_name": "Контент и блог",
+   "date": "2026-12-20"
+  }
+ ]
 }
