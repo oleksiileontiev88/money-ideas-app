@@ -58,10 +58,11 @@ def get_json(url, timeout=20):
 
 def src_hn(now):
     out = []
-    since = int(now) - 3 * 86400
-    for q in ("side hustle", "passive income", "bootstrapped revenue", "indie hacker", "made $ per month"):
+    since = int(now) - 14 * 86400
+    for q in ("side hustle", "passive income", "bootstrapped", "indie hacker", "per month revenue", "freelance", "my business", "solo founder", "make money online", "profitable"):
         url = ("https://hn.algolia.com/api/v1/search?tags=story&hitsPerPage=30"
                "&numericFilters=created_at_i>%d&query=%s" % (since, urllib.parse.quote(q)))
+        time.sleep(0.5)
         for h in get_json(url).get("hits", []):
             if not h.get("title"):
                 continue
@@ -81,7 +82,13 @@ def src_reddit(now):
     out = []
     for sub in ("sidehustle", "Entrepreneur", "passive_income", "SideProject", "juststart", "EntrepreneurRideAlong"):
         url = "https://www.reddit.com/r/%s/top.json?t=day&limit=25" % sub
-        for c in get_json(url).get("data", {}).get("children", []):
+        try:
+            children = get_json(url).get("data", {}).get("children", [])
+        except Exception:
+            if not out and sub != "sidehustle":
+                raise  # Reddit закрыт целиком — не мучаем остальные
+            raise
+        for c in children:
             d = c.get("data", {})
             if d.get("over_18") or not d.get("title"):
                 continue
@@ -101,7 +108,8 @@ def src_reddit(now):
 def src_devto(now):
     out = []
     for tag in ("sidehustle", "freelance", "indiehackers"):
-        url = "https://dev.to/api/articles?tag=%s&top=3&per_page=25" % tag
+        url = "https://dev.to/api/articles?tag=%s&top=7&per_page=25" % tag
+        time.sleep(3)
         for a in get_json(url):
             out.append({
                 "title": a.get("title", ""),
