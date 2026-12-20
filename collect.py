@@ -17,6 +17,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "data", "ideas.json")
@@ -125,7 +126,52 @@ def src_devto(now):
     return out
 
 
-SOURCES = (("Hacker News", src_hn), ("Reddit", src_reddit), ("dev.to", src_devto))
+
+FEEDS = (
+    ("Medium", "https://medium.com/feed/tag/side-hustle"),
+    ("Medium", "https://medium.com/feed/tag/passive-income"),
+    ("Medium", "https://medium.com/feed/tag/freelancing"),
+    ("Medium", "https://medium.com/feed/tag/make-money-online"),
+    ("Medium", "https://medium.com/feed/tag/solopreneur"),
+    ("Product Hunt", "https://www.producthunt.com/feed"),
+    ("Lobsters", "https://lobste.rs/t/practices.rss"),
+)
+
+
+def parse_feed(xml, source, now):
+    """RSS 2.0 и Atom. Голосов и комментариев в ленте нет — ставим 0."""
+    out = []
+    root = ET.fromstring(xml)
+    for it in list(root.iter("item")) + list(root.iter("{http://www.w3.org/2005/Atom}entry")):
+        title = (it.findtext("title") or it.findtext("{http://www.w3.org/2005/Atom}title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        if not link:
+            le = it.find("{http://www.w3.org/2005/Atom}link")
+            link = le.get("href") if le is not None else ""
+        if title and link:
+            out.append({"title": title, "url": link, "discuss": link, "source": source,
+                        "points": 0, "comments": 0, "ts": int(now)})
+    return out
+
+
+def src_rss(now):
+    out, errors = [], 0
+    for name, url in FEEDS:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                got = parse_feed(r.read(), name, now)
+            print("  %s %s: %d" % (name, url.rsplit("/", 1)[-1], len(got)))
+            out += got
+        except Exception as e:
+            errors += 1
+            print("  %s: не ответил (%s)" % (url, e), file=sys.stderr)
+        time.sleep(1)
+    if not out:
+        raise RuntimeError("ни одна лента не ответила")
+    return out
+
+SOURCES = (("Hacker News", src_hn), ("Reddit", src_reddit), ("dev.to", src_devto), ("Ленты", src_rss))
 
 
 def norm(title):
@@ -158,6 +204,8 @@ def score(item):
         return None
     pts, why = 0.0, []
     demand = math.log10(1 + item["points"] + 2 * item["comments"])  # 0..~4
+    if item["points"] == 0 and item["comments"] == 0:
+        demand = 1.2  # у лент нет голосов — средний интерес
     pts += min(demand, 3.5) / 3.5 * 40
     if item["comments"] >= 20:
         why.append("активно обсуждают (%d комментариев)" % item["comments"])

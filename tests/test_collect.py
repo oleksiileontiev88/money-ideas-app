@@ -27,3 +27,9 @@ def test_build_dedup_and_top():
 
 def test_category():
     assert c.category("Selling on Etsy made $500")[0] == "ecom"
+
+def test_parse_rss_and_atom():
+    rss = b"<rss><channel><item><title>I made $900 a month</title><link>http://a</link></item></channel></rss>"
+    atom = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Side hustle $500 profit</title><link href="http://b"/></entry></feed>'
+    assert c.parse_feed(rss, "Medium", 0)[0]["url"] == "http://a"
+    assert c.parse_feed(atom, "X", 0)[0]["url"] == "http://b"
